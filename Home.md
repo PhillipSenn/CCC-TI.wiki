@@ -8,9 +8,11 @@ _Italic_
 * Unordered List Item
 * Unordered List Item
 
-1. Ordered List ItemOrdered List Item
+1. Ordered List Item
+Ordered List Item
 
 > Blockquote
 
 ***
 
+![image](https://github.com/PhillipSenn/CCC-TI/assets/182684/d4ce65ce-28fa-4487-a55d-591805e3ca1f)
